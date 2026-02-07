@@ -1,0 +1,30 @@
+body{
+    background-image: url("https://media.istockphoto.com/id/1092139474/photo/empty-green-casino-poker-table-cloth-with-spotlight.jpg?s=612x612&w=0&k=20&c=0TwjfTAxxMdBPKBnnrhRDmsvYS7ui3Ly_u9HZms8QAc=");
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+h1{
+    color: goldenrod;
+    font-size: 70px;
+}
+
+#message-el{
+    font-style: italic;
+}
+
+button {
+    color: #016f32;
+    width: 220px;
+    background-color: goldenrod;
+    font-size: 25px;
+    border: transparent;
+    border-radius: 3px;
+    padding: 5px 0;
+    font-weight: bold;
+}
