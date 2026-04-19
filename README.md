@@ -1,3 +1,5 @@
+Blackjack game
+
 Welcome to a simplified online Blackjack game! 
 This is a beginner-friendly web project where the goal is to reach a card sum of 21 without going over.
 
