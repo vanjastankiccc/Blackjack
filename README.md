@@ -9,6 +9,8 @@ This is a beginner-friendly web project where the goal is to reach a card sum of
 5. Try to reach 21 exactly.
 6. If your sum goes over 21, you lose and must restart the game by pressing "Start Game".
 
-3, 2, 1...
+🛠️ Built With
 
-Start Game!
+- HTML
+- CSS
+- JavaScript
